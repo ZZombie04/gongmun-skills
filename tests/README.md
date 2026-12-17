@@ -14,6 +14,8 @@ python -m unittest discover -s tests -v     # 검사기 시험 17개
 | 민원 검사기 | 유형별 답변 예시 11개는 오류 0, 틀린 답변에서 접수번호(2AA)·감성 문장·비하·추측·전화 갈음·떠넘기기·구제절차 누락·개인정보·마크다운·요일 오류를 찾아냄, 제23조 종결 요건 |
 | 저장소 | SKILL.md 규격(이름=폴더, 설명 200자 이하), 이식용 지침 8,000자 이하, 매니페스트 이름·버전 일치, zip 구조(Claude는 폴더째, Gemini는 SKILL.md가 맨 위), 개인정보 문자열 없음 |
 | Claude Code | `claude plugin validate .` 와 `claude plugin validate .claude-plugin/marketplace.json` 모두 통과(경고 없음) |
+| 깃허브에서 설치 | 공개 저장소에 올린 뒤 깨끗한 Claude Code 설정에서 `claude plugin marketplace add ZZombie04/gongmun-skills` → `claude plugin install gongmun-office@gongmun-skills` 성공, 스킬 2개 설치·사용 설정 확인 |
+| 내려받기 링크 | README의 zip 6개를 깃허브에서 내려받아 만든 파일과 해시가 같음을 확인 |
 
 ## 2. 실제 출력 시험(2026. 12. 17.)
 
@@ -44,5 +46,5 @@ python -m unittest discover -s tests -v     # 검사기 시험 17개
 | 환경 | 상태 |
 |---|---|
 | claude.ai 스킬·플러그인 올리기, ChatGPT 스킬·플러그인 ZIP, Gemini 스킬 올리기 | 각 서비스의 공식 도움말 형식대로 zip을 만들었으나 계정이 필요해 직접 올려 보지 못함 |
-| Claude Code에서 실제 대화 | 플러그인 검증은 통과. 이 PC의 Claude Code 명령줄이 로그인되어 있지 않아 대화 시험은 AI 세션에 스킬 파일을 직접 주는 방식으로 대신함. 로그인된 환경에서는 `python tests/eval/run_claude.py <claude 경로> G2 G3 G6 M2 M3` 로 플러그인을 실제로 불러 시험할 수 있음 |
+| Claude Code에서 실제 대화 | 깃허브 설치까지는 확인. 이 PC의 Claude Code 명령줄이 로그인되어 있지 않아 대화 시험은 AI 세션에 스킬 파일을 직접 주는 방식으로 대신함. 로그인된 환경에서는 `python tests/eval/run_claude.py <claude 경로> G2 G3 G6 M2 M3` 로 플러그인을 실제로 불러 시험할 수 있음 |
 | Codex, Gemini CLI, Antigravity | 이 PC에 설치되어 있지 않음 |
