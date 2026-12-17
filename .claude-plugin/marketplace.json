@@ -1,0 +1,20 @@
+{
+  "name": "gongmun-skills",
+  "owner": {
+    "name": "ZZombie04"
+  },
+  "metadata": {
+    "description": "공문 작성·국민신문고 답변 스킬 마켓플레이스",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gongmun-office",
+      "source": "./",
+      "description": "공문(기안문·시행문) 작성·검토(gongmun-writer)와 국민신문고 민원 답변(minwon-answer) 스킬",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["공문", "기안문", "공문표시제", "국민신문고", "민원"]
+    }
+  ]
+}

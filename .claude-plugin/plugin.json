@@ -1,0 +1,12 @@
+{
+  "name": "gongmun-office",
+  "version": "1.0.0",
+  "description": "교육청·학교 공문(기안문·시행문) 작성·검토와 국민신문고 민원 답변 작성 스킬 묶음. 공문표시제, 행정업무규정 표기법, 민원처리법을 따른다.",
+  "author": {
+    "name": "ZZombie04"
+  },
+  "homepage": "https://github.com/ZZombie04/gongmun-skills",
+  "repository": "https://github.com/ZZombie04/gongmun-skills",
+  "license": "MIT",
+  "keywords": ["공문", "기안문", "공문표시제", "국민신문고", "민원", "교육청", "korean", "government-document"]
+}

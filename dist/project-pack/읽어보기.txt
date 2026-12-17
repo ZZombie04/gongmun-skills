@@ -1,0 +1,5 @@
+스킬 기능이 없는 AI(ChatGPT 프로젝트, Gemini Gem, Claude 프로젝트, Copilot 에이전트)에 쓰는 묶음입니다.
+1) 지침_*.md 중 하나의 내용을 전부 복사해 ‘지침(Instructions)’ 칸에 붙여 넣습니다.
+   공문만 쓰면 지침_공문작성, 민원 답변만 쓰면 지침_국민신문고답변, 둘 다 쓰면 지침_통합.
+2) 지식_*.md 파일을 ‘파일(Knowledge)’에 올립니다.
+자세한 방법: https://github.com/ZZombie04/gongmun-skills/tree/main/docs
