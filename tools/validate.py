@@ -122,8 +122,8 @@ def check_dist():
         return
     for name in SKILLS:
         src = source_files(name)
-        cz = dist / "claude" / f"{name}.zip"
-        gz = dist / "gemini" / f"{name}.zip"
+        cz = dist / "claude" / f"claude-{name}.zip"
+        gz = dist / "gemini" / f"gemini-{name}.zip"
         for z, prefix in ((cz, f"{name}/"), (gz, "")):
             if not z.exists():
                 bad(f"{z.relative_to(ROOT)} 없음")

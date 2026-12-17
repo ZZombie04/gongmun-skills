@@ -1,6 +1,6 @@
 # Gemini에 설치하기 (gemini.google.com 웹·Mac 앱·모바일)
 
-2026년 12월 Google Gemini 고객센터 안내 기준입니다.
+2026년 12월 Gemini 앱 고객센터(한국어) 「Gemini 앱에서 스킬 만들기 및 관리하기」 기준입니다.
 
 | 방법 | 대상 | 부르는 법 |
 |---|---|---|
@@ -15,18 +15,19 @@
 
 Gemini는 **zip 맨 위(기본 폴더)에 SKILL.md** 가 있어야 합니다. 그래서 Gemini용 zip 을 따로 만들어 두었습니다.
 
-- [gongmun-writer.zip(Gemini용)](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/gemini/gongmun-writer.zip)
-- [minwon-answer.zip(Gemini용)](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/gemini/minwon-answer.zip)
+- [gemini-gongmun-writer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/gemini/gemini-gongmun-writer.zip) — 공문 작성
+- [gemini-minwon-answer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/gemini/gemini-minwon-answer.zip) — 국민신문고 답변
 
 ### 올리기(웹 또는 Mac 앱)
 
 1. gemini.google.com 에 로그인합니다.
 2. 왼쪽 사이드바에서 **맞춤설정** 을 누릅니다. 안 보이면 먼저 **더보기** 를 누릅니다.
 3. 위쪽에서 **스킬** 을 고릅니다.
-4. **만들기 › 업로드** 를 누릅니다.
-5. 내려받은 `gongmun-writer.zip` 을 고르고 **열기 › 업로드** 를 누릅니다.
-6. 내용을 **검토** 한 뒤 **만들기** 를 누릅니다.
-7. 같은 방법으로 `minwon-answer.zip` 도 올립니다.
+4. 스킬 페이지 위쪽 **만들기 › 업로드** 를 누릅니다.
+5. 내려받은 `gemini-gongmun-writer.zip` 을 고르고 **열기** 를 누릅니다.
+6. 파일을 더 넣으라는 칸이 나오면 넣을 것 없이 **업로드** 를 누릅니다.
+7. 스킬 내용을 검토한 뒤 위쪽 **만들기** 를 누릅니다.
+8. 같은 방법으로 `gemini-minwon-answer.zip` 도 올립니다.
 
 ### 쓰기
 
@@ -59,5 +60,5 @@ Gemini는 **zip 맨 위(기본 폴더)에 SKILL.md** 가 있어야 합니다. �
 | 증상 | 확인할 것 |
 |---|---|
 | 맞춤설정·스킬 메뉴가 없다 | 만 18세 이상·로그인 상태인지, 지원 지역·계정 종류인지 확인. 없으면 방법 2 |
-| 업로드 오류 | `dist/gemini/` 의 zip 인지 확인(맨 위에 SKILL.md). Claude용 zip 은 폴더가 한 겹 더 있어 거절될 수 있습니다 |
+| 업로드 오류 | 이름이 `gemini-` 로 시작하는 zip 인지 확인(맨 위에 SKILL.md). `claude-` zip 은 폴더가 한 겹 더 있어 거절될 수 있습니다 |
 | 스킬이 안 쓰인다 | 스킬 목록에서 활성화 상태 확인, `/` 로 직접 부르기 |

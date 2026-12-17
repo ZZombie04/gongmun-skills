@@ -5,8 +5,9 @@
 python tools/build.py
 
 만드는 것(dist/)
-  claude/<스킬>.zip        Claude 스킬 올리기·ChatGPT 스킬 올리기용(zip 안 맨 위에 <스킬>/SKILL.md)
-  gemini/<스킬>.zip        Gemini 스킬 올리기용(zip 맨 위에 SKILL.md)
+  claude/claude-<스킬>.zip  Claude 스킬 올리기·ChatGPT 스킬 올리기용(zip 안 맨 위에 <스킬>/SKILL.md)
+  gemini/gemini-<스킬>.zip  Gemini 스킬 올리기용(zip 맨 위에 SKILL.md)
+  (내려받기 폴더에서 이름이 겹치지 않게 앞에 서비스 이름을 붙인다)
   plugin/gongmun-office-plugin.zip   Claude ‘플러그인 올리기’·ChatGPT ‘ZIP 파일 추가’용
                                      (.claude-plugin/plugin.json + plugin.json + skills/)
   project-pack/            스킬 기능이 없는 곳(프로젝트·Gem·Copilot)에 붙여 넣는 지침과 지식 파일
@@ -52,10 +53,10 @@ def build_skill_zips():
         src = ROOT / "skills" / name
         (DIST / "claude").mkdir(parents=True, exist_ok=True)
         (DIST / "gemini").mkdir(parents=True, exist_ok=True)
-        with zipfile.ZipFile(DIST / "claude" / f"{name}.zip", "w") as zf:
+        with zipfile.ZipFile(DIST / "claude" / f"claude-{name}.zip", "w") as zf:
             for p in files_under(src):
                 add(zf, p, f"{name}/{p.relative_to(src).as_posix()}")
-        with zipfile.ZipFile(DIST / "gemini" / f"{name}.zip", "w") as zf:
+        with zipfile.ZipFile(DIST / "gemini" / f"gemini-{name}.zip", "w") as zf:
             for p in files_under(src):
                 add(zf, p, p.relative_to(src).as_posix())
 

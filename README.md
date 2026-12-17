@@ -17,10 +17,10 @@
 
 | AI | 가장 쉬운 방법 | 부르는 법 | 자세히 |
 |---|---|---|---|
-| **Claude** (claude.ai 웹·데스크톱·모바일) | 맞춤 설정 › 스킬 › 추가 › 스킬 올리기에 `gongmun-writer.zip`, `minwon-answer.zip` 올리기 — 또는 맞춤 설정 › 플러그인 › 마켓플레이스 추가에 `ZZombie04/gongmun-skills` | 그냥 요청하면 자동. 직접 부르려면 메시지 칸에 **`/`** → `gongmun-writer` | [docs/설치_Claude.md](docs/설치_Claude.md) |
-| **ChatGPT** (웹·데스크톱) | Business·Enterprise·Edu: 플러그인 › 스킬 › 추가 › 컴퓨터에서 올리기. 플러그인 ZIP 올리기가 보이면 `gongmun-office-plugin.zip` | 스킬은 자동. 플러그인은 메시지 칸에 **`@`** → ‘공문 도우미’ | [docs/설치_ChatGPT.md](docs/설치_ChatGPT.md) |
-| **ChatGPT** (개인 요금제 포함 모두) | 프로젝트 만들기 › 지침에 `지침_통합.md` 붙여 넣기 › 지식 파일 2개 올리기 | 그 프로젝트 안에서 대화 | [docs/설치_ChatGPT.md](docs/설치_ChatGPT.md) |
-| **Gemini** (gemini.google.com) | 맞춤설정 › 스킬 › 만들기 › 업로드에 `dist/gemini/` 의 zip 올리기 | 메시지 칸에 **`/`**(업데이트된 화면은 **`@`**) → 스킬 선택 | [docs/설치_Gemini.md](docs/설치_Gemini.md) |
+| **Claude** (claude.ai 웹·데스크톱·모바일) | 설정 › 기능에서 코드 실행 켜기 → 사이드바 **플러그인 › 추가 › 플러그인 업로드** 에 `claude-gongmun-writer.zip`, `claude-minwon-answer.zip` 올리기 | 그냥 요청하면 자동. 직접 부르려면 메시지 칸에 **`/`** → `gongmun-writer` | [docs/설치_Claude.md](docs/설치_Claude.md) |
+| **ChatGPT** (웹·데스크톱) | Business·Enterprise·Edu: 사이드바 **플러그인 › 스킬 탭 › 추가 › 컴퓨터에서 업로드**. 플러그인 화면에 ZIP 파일 추가가 보이면 `gongmun-office-plugin.zip` | 스킬은 자동. 플러그인은 메시지 칸에 **`@`** → ‘공문 도우미’ | [docs/설치_ChatGPT.md](docs/설치_ChatGPT.md) |
+| **ChatGPT** (개인 요금제 포함 모두) | 프로젝트 만들기 › 프로젝트 설정 › 지침에 `지침_통합.md` 붙여 넣기 › 파일 2개 추가 | 그 프로젝트 안에서 대화 | [docs/설치_ChatGPT.md](docs/설치_ChatGPT.md) |
+| **Gemini** (gemini.google.com) | 사이드바 **맞춤설정 › 스킬 › 만들기 › 업로드** 에 `gemini-gongmun-writer.zip`, `gemini-minwon-answer.zip` 올리기 | 메시지 칸에 **`/`**(업데이트된 화면은 **`@`**) → 스킬 선택 | [docs/설치_Gemini.md](docs/설치_Gemini.md) |
 | **Gemini** (학교·기관 Workspace 계정) | Gem 만들기 › 안내에 지침 붙여 넣기 › 지식에 파일 2개 | Gem 목록에서 열기 | [docs/설치_Gemini.md](docs/설치_Gemini.md) |
 | **Claude Code** | `/plugin marketplace add ZZombie04/gongmun-skills` → `/plugin install gongmun-office@gongmun-skills` | `/gongmun-office:gongmun-writer` | [docs/설치_기타.md](docs/설치_기타.md) |
 | **Codex, Gemini CLI, Copilot, 그 밖의 AI** | 저장소·지침 붙여 넣기 | 도구마다 다름 | [docs/설치_기타.md](docs/설치_기타.md) |
@@ -29,8 +29,8 @@
 
 | 파일 | 쓰는 곳 |
 |---|---|
-| [dist/claude/gongmun-writer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/claude/gongmun-writer.zip) · [minwon-answer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/claude/minwon-answer.zip) | Claude 스킬 올리기, ChatGPT 스킬 올리기 |
-| [dist/gemini/gongmun-writer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/gemini/gongmun-writer.zip) · [minwon-answer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/gemini/minwon-answer.zip) | Gemini 스킬 업로드(zip 맨 위에 SKILL.md) |
+| [claude-gongmun-writer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/claude/claude-gongmun-writer.zip) · [claude-minwon-answer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/claude/claude-minwon-answer.zip) | Claude 스킬 올리기, ChatGPT 스킬 올리기 |
+| [gemini-gongmun-writer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/gemini/gemini-gongmun-writer.zip) · [gemini-minwon-answer.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/gemini/gemini-minwon-answer.zip) | Gemini 스킬 업로드(zip 맨 위에 SKILL.md) |
 | [dist/plugin/gongmun-office-plugin.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/plugin/gongmun-office-plugin.zip) | Claude 플러그인 올리기, ChatGPT 플러그인 ZIP 추가(두 스킬을 한 번에) |
 | [dist/project-pack.zip](https://github.com/ZZombie04/gongmun-skills/raw/main/dist/project-pack.zip) | 스킬 기능이 없는 곳: ChatGPT·Claude 프로젝트, Gemini Gem, Copilot 에이전트 |
 
